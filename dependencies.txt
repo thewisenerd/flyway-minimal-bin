@@ -25,6 +25,7 @@ com.microsoft.sqlserver:mssql-jdbc:12.10.1.jre11
 com.microsoft.azure:msal4j:1.26.1
 com.azure:azure-json:1.4.0
 org.slf4j:slf4j-api:1.7.36
+org.slf4j:slf4j-nop:1.7.36
 
 # postgresql
 # https://jdbc.postgresql.org
