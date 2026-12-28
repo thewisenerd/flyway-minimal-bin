@@ -7,6 +7,8 @@ org.flywaydb:flyway-commandline:13.13.0
 org.flywaydb:flyway-core:13.13.0
 org.flywaydb:flyway-core-utilities:13.13.0
 org.flywaydb:flyway-command-mcp:13.13.0
+org.jline:jansi:4.3.1
+org.apache.commons:commons-text:1.10.0
 tools.jackson.core:jackson-core:3.1.8
 tools.jackson.core:jackson-databind:3.1.8
 tools.jackson.dataformat:jackson-dataformat-toml:3.1.8
