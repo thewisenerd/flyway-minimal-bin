@@ -1,0 +1,36 @@
+# maven coordinates, group:artifact:version, fetched from https://repo1.maven.org/maven2
+# transitive dependencies are not resolved: list every jar.
+
+# core: do not change. all org.flywaydb versions in this file must match.
+# https://documentation.red-gate.com/fd
+org.flywaydb:flyway-commandline:13.13.0
+org.flywaydb:flyway-core:13.13.0
+org.flywaydb:flyway-core-utilities:13.13.0
+org.flywaydb:flyway-command-mcp:13.13.0
+tools.jackson.core:jackson-core:3.1.8
+tools.jackson.core:jackson-databind:3.1.8
+tools.jackson.dataformat:jackson-dataformat-toml:3.1.8
+com.fasterxml.jackson.core:jackson-annotations:2.21
+
+# drivers: uncomment the ones you need.
+
+# sql server / azure sql
+# https://learn.microsoft.com/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server
+org.flywaydb:flyway-sqlserver:13.13.0
+com.microsoft.sqlserver:mssql-jdbc:12.10.1.jre11
+# azure ad sign-in: ActiveDirectoryInteractive, Password, ServicePrincipal
+# https://learn.microsoft.com/sql/connect/jdbc/connecting-using-azure-active-directory-authentication
+com.microsoft.azure:msal4j:1.26.1
+com.azure:azure-json:1.4.0
+org.slf4j:slf4j-api:1.7.36
+
+# postgresql
+# https://jdbc.postgresql.org
+# org.flywaydb:flyway-database-postgresql:13.13.0
+# org.flywaydb:flyway-database-cockroachdb:13.13.0
+# org.postgresql:postgresql:42.7.15
+
+# mysql
+# https://dev.mysql.com/doc/connector-j/en/
+# org.flywaydb:flyway-mysql:13.13.0
+# com.mysql:mysql-connector-j:26.10.0
